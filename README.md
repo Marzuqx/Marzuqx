@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi, I'm Marzuq 👋
+
+I'm a student passionate about exploring technology, building projects, and learning new things every day.
+
+    🌱 Currently learning and experimenting with code.
+
+    🔭 Always open to interesting projects and collaborations.
+
+Feel free to check out my repositories!
 
 <!--
 **Marzuqx/Marzuqx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
