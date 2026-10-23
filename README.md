@@ -2,9 +2,9 @@
 
 I'm a student passionate about exploring technology, building projects, and learning new things every day.
 
-    🌱 Currently learning and experimenting with code.
+    1.I am a Larper.
 
-    🔭 Always open to interesting projects and collaborations.
+    2. i Always Larp.
 
 Feel free to check out my repositories!
 
